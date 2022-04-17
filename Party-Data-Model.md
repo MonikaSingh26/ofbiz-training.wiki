@@ -46,7 +46,7 @@ Monika Singh:
 }
 
 
-***Data Insert Statement**
+** Data Insert Statement. **
 
 1. insert into party (party_id,party_type_id,status_id) values ('1001','PERSON','PARTY_ENABLED');
 
