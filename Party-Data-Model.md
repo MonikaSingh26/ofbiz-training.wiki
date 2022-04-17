@@ -1,4 +1,4 @@
-```json
+
 
 Monika Singh:
 {
@@ -20,6 +20,7 @@ Monika Singh:
 	                        “postalCode”: ”452010”,
 	                        “addressType”: ”Home”
 	},
+
 	{
 		                “name”: ”Medi-Caps University”
 				“streetAddress”: ”AB Rd, Pigdamber”,
@@ -30,6 +31,7 @@ Monika Singh:
 	                        “postalCode”: ”453331”,
 	                        “addressType”: ”PG College”
 	},
+
 	{
 		                “name”: ”Hotwax Systems”
 				“houseNo”: ”80”
@@ -46,7 +48,7 @@ Monika Singh:
 }
 
 
-** Data Insert Statement. **
+ Data Insert Statement.
 
 1. insert into party (party_id,party_type_id,status_id) values ('1001','PERSON','PARTY_ENABLED');
 
