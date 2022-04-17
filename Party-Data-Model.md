@@ -1,5 +1,4 @@
 
-
 Monika Singh:
 {
 	“name”: ”Monika Singh”,
@@ -8,7 +7,9 @@ Monika Singh:
         “nickName”: ”Nikki”,
         “birthDate”: ”26/01/1998”,
         “email”: ”monika.singh@hotwaxsystems.com”
-	“address”: [
+	“address”: 
+
+[
 			{
 				“name”: ”Monika Singh”
 				“houseNo”: ”sc-02”
