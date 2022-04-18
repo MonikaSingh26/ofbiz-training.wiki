@@ -36,6 +36,16 @@ The below JSON data files are added to be used as a reference to prepare the dat
 ]
 ```
 
+**Insert Statement for Party Entity**
+```SQL
+Insert into Party(partyId, partyTypeId) values ('monika101', 'PERSON')
+Insert into Party(partyId, partyTypeId) values ('aparna102', 'PERSON')
+Insert into Party(partyId, partyTypeId) values ('bhavna103', 'PERSON')
+Insert into Party(partyId, partyTypeId) values ('yamini104', 'PERSON')
+```
+
+
+
 **Person**
 
 ```JSON
@@ -78,6 +88,14 @@ The below JSON data files are added to be used as a reference to prepare the dat
 
 	}
 ]
+```
+
+**Insert Statement for Person Entity**
+```SQL
+Insert into Person('partyId', 'firstName', 'lastName', 'gender', 'birthDate', 'employmentStatusEnumId', 'occupation')values('monika101', 'Monika', 'Singh', 'F', '1999-06-15', 'EMPS_FULLTIME', 'Software Engineer')
+Insert into Person('partyId', 'firstName', 'lastName', 'gender', 'birthDate', 'employmentStatusEnumId', 'occupation')values('aparna102', 'Aparna', 'Misar', 'F', '1999-09-14', 'EMPS_FULLTIME', 'Doctor')
+Insert into Person('partyId', 'firstName', 'lastName', 'gender', 'birthDate', 'employmentStatusEnumId', 'occupation')values('bhavna103', 'Bhavna', 'Gawhade', 'F', '1998-06-11', 'EMPS_PARTTIME', 'Software Engineer')
+Insert into Person('partyId', 'firstName', 'lastName', 'gender', 'birthDate', 'employmentStatusEnumId', 'occupation')values('yamini104', 'Yamini', 'Bhagat', 'F', '1998-06-11', 'EMPS_FULLTIME', 'Software Engineer')
 ```
 
 **PartyRole**
